@@ -1,0 +1,257 @@
+/* 《雪的距离》· 首页
+   雪夜首屏 → 纸白的栏目导览。封面用 .hero / 内页统一用 base.css 的组件。 */
+
+/* ---------- 首屏 ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: clamp(560px, calc(100vh - var(--header-h)), 800px);
+  display: flex;
+  align-items: stretch;
+  background:
+    radial-gradient(52% 66% at 78% 18%, rgba(102, 154, 181, .27), transparent 66%),
+    radial-gradient(40% 50% at 10% 100%, rgba(56, 104, 130, .26), transparent 70%),
+    linear-gradient(180deg, #06131f 0%, #0b2233 52%, #12354b 100%);
+  color: #edf7fc;
+}
+.hero-snow { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+#hero-snow { display: block; width: 100%; height: 100%; }
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-top: clamp(2.5rem, 6vw, 5rem);
+  padding-bottom: clamp(3.5rem, 8vw, 7rem);
+}
+.hero-copy { max-width: 880px; }
+.hero-eyebrow {
+  margin: 0 0 1.6rem;
+  color: var(--c-ice);
+  font-size: .78rem;
+  letter-spacing: .32em;
+  animation: heroRise .9s var(--ease) both;
+}
+.hero-title {
+  margin: 0;
+  color: #f3fafd;
+  font-size: clamp(4.1rem, 12.5vw, 9.6rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: .13em;
+  text-shadow: 0 0 46px rgba(168, 220, 245, .16);
+  animation: heroRise 1.05s var(--ease) both;
+}
+.hero-sub {
+  margin: 1.5rem 0 0;
+  color: #bed8e6;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.9vw, 1.35rem);
+  letter-spacing: .16em;
+  animation: heroRise 1.05s .12s var(--ease) both;
+}
+.hero-cue {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: clamp(2.4rem, 6vw, 4.2rem);
+  color: rgba(224, 241, 250, .64);
+  font-size: .8rem;
+  letter-spacing: .12em;
+  text-decoration: none;
+  animation: heroRise 1.05s .25s var(--ease) both;
+}
+.hero-cue:hover { color: #fff; }
+.hero-cue-line {
+  display: block;
+  width: 1px;
+  height: 46px;
+  background: linear-gradient(180deg, rgba(190, 229, 246, .1), rgba(190, 229, 246, .85));
+}
+
+.hero-ruler {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .55rem;
+  align-self: center;
+  color: rgba(194, 225, 241, .72);
+  font-size: .74rem;
+  letter-spacing: .08em;
+  line-height: 1.4;
+  text-align: center;
+}
+.hero-ruler-cap { font-family: var(--font-display); font-size: .95rem; letter-spacing: .2em; color: #d1e8f4; }
+.hero-ruler-num { font-size: .7rem; color: rgba(198, 226, 242, .6); font-variant-numeric: tabular-nums; }
+.hero-ruler-num small { font-size: .8em; }
+.hero-ruler-line {
+  position: relative;
+  display: block;
+  width: 1px;
+  height: clamp(130px, 25vh, 240px);
+  background: linear-gradient(180deg, rgba(197, 229, 245, .6), rgba(197, 229, 245, .25));
+}
+.hero-ruler-line::after {
+  content: "";
+  position: absolute;
+  top: 0; bottom: 0;
+  left: -5px;
+  width: 11px;
+  background: repeating-linear-gradient(180deg, rgba(196, 228, 244, .7) 0, rgba(196, 228, 244, .7) 1px, transparent 1px, transparent 25px);
+  opacity: .65;
+}
+.hero-ruler-note {
+  width: max-content;
+  max-width: none;
+  white-space: nowrap;
+  margin-top: 1rem;
+  color: rgba(192, 223, 239, .42);
+  font-size: .66rem;
+  line-height: 1.8;
+  letter-spacing: .04em;
+}
+.hero-fade {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  z-index: 1;
+  height: clamp(70px, 12vh, 150px);
+  background: linear-gradient(180deg, transparent, var(--c-paper) 95%);
+  pointer-events: none;
+}
+
+@keyframes heroRise {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- 写在前面 ---------- */
+.home-concept { padding-top: clamp(3.5rem, 8vw, 6.5rem); }
+.home-concept-grid {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  align-items: start;
+}
+.home-statement {
+  margin: .2rem 0 0;
+  font-size: clamp(2.4rem, 4.4vw, 4.1rem);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: .03em;
+}
+.home-statement span { color: var(--c-ice-deep); }
+.home-statement-line { display: inline-block; white-space: nowrap; }
+.home-concept-copy { padding-top: .5rem; }
+.home-concept-copy p { margin-bottom: 1.1em; }
+.home-quote {
+  margin: 2rem 0 0;
+  padding: .2rem 0 .2rem 1.2rem;
+  border-left: 2px solid var(--c-ice-deep);
+}
+.home-quote p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+}
+.home-quote cite { font-style: normal; color: var(--c-ink-soft); font-size: .8rem; }
+
+/* ---------- 栏目标题总抬头 ---------- */
+.home-section-head { margin: 0 0 1.4rem; }
+.home-section-head h2 {
+  margin: .2rem 0 0;
+  font-size: clamp(1.75rem, 3.4vw, 2.7rem);
+  font-weight: 500;
+  letter-spacing: .02em;
+}
+
+/* ---------- 六个栏目 ---------- */
+.home-columns { padding-top: clamp(4.5rem, 10vw, 8rem); }
+.home-col-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(1.5rem, 4vw, 4rem);
+  margin: .6rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--c-line-strong);
+}
+.home-col-list li { border-bottom: 1px solid var(--c-line); }
+.home-col {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.15rem .15rem 1.05rem;
+  color: inherit;
+  text-decoration: none;
+  transition: background .18s var(--ease), padding-left .18s var(--ease);
+}
+.home-col:hover { background: rgba(169, 199, 218, .16); padding-left: .55rem; color: inherit; }
+.home-col__num {
+  flex: none;
+  width: 1.8em;
+  color: var(--c-ice-deep);
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+}
+.home-col__main { display: block; min-width: 0; }
+.home-col__kicker { display: block; margin-bottom: .05rem; color: var(--c-ice-deep); font-size: .72rem; letter-spacing: .16em; }
+.home-col h3 { margin: 0 0 .25rem; font-size: clamp(1.25rem, 1.9vw, 1.5rem); font-weight: 600; }
+.home-col p { margin: 0; color: var(--c-ink-soft); font-size: .87rem; line-height: 1.75; }
+.home-col__go { margin-left: auto; padding-top: .5rem; color: var(--c-ice-deep); font-size: 1.15rem; transition: transform .18s var(--ease); }
+.home-col:hover .home-col__go { transform: translateX(4px); }
+
+/* ---------- 三个动手试试 ---------- */
+.home-try { padding-top: clamp(4.5rem, 10vw, 8rem); }
+.home-try-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.home-try-card {
+  display: block;
+  padding: 1.25rem 1.25rem 1.1rem;
+  border: 1px solid var(--c-line);
+  border-top: 2px solid var(--c-ice-deep);
+  background: var(--c-card);
+  color: inherit;
+  text-decoration: none;
+  transition: transform .18s var(--ease), background .18s var(--ease);
+}
+.home-try-card:hover { transform: translateY(-3px); background: #fff; color: inherit; }
+.home-try-num { color: var(--c-seal); font-size: .72rem; letter-spacing: .14em; }
+.home-try-card h3 { margin: .25rem 0 .35rem; font-size: 1.25rem; }
+.home-try-card p { margin: 0 0 .7rem; color: var(--c-ink-soft); font-size: .87rem; line-height: 1.75; }
+.home-try-go { color: var(--c-ice-deep); font-size: .82rem; }
+
+.home-footnote { padding: 3rem 0 1rem; }
+.home-footnote p { color: var(--c-ink-soft); font-size: .85rem; }
+
+/* ---------- 入场（仅有 JS 时启用，无 JS 保持可见） ---------- */
+.js-reveal .reveal { opacity: 0; transform: translateY(22px); transition: opacity .75s var(--ease), transform .75s var(--ease); }
+.js-reveal .reveal.is-visible { opacity: 1; transform: translateY(0); }
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 900px) {
+  .hero-inner { align-items: center; }
+  .hero-ruler { display: none; }
+  .home-concept-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .home-concept-copy { padding-top: 0; }
+  .home-try-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .hero { min-height: clamp(520px, calc(100svh - var(--header-h)), 700px); }
+  .hero-title { letter-spacing: .07em; }
+  .hero-inner { padding-bottom: 3.4rem; }
+  .hero-cue { font-size: .72rem; }
+  .home-col-list { grid-template-columns: 1fr; }
+  .home-col-list li:last-child { border-bottom: 0; }
+  .home-statement br { display: none; }
+  .home-try-grid { gap: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-eyebrow, .hero-title, .hero-sub, .hero-cue { animation: none; }
+  .js-reveal .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+@media print { .js-reveal .reveal { opacity: 1 !important; transform: none !important; } }

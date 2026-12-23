@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="不规则雪晶图标">
+<g fill="none" stroke="#3e6a82" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M90 90 L88 36 L102 62 M90 90 L128 76 L112 98 M90 90 L131 122 L106 120 M90 90 L94 145 L78 129 M90 90 L52 119 L79 99 M90 90 L49 59 L72 69" stroke-width="2.2"/>
+  <path d="M88 36 L82 50 M131 122 L145 114 M49 59 L37 63" stroke-width="1.6" opacity=".8"/>
+  <circle cx="90" cy="90" r="7" fill="rgba(169,199,218,.4)" stroke-width="1.4"/>
+  <circle cx="120" cy="58" r="3" fill="#3e6a82" stroke="none"/>
+</g>
+</svg>

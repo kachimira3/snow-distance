@@ -1,0 +1,184 @@
+/* 02 · 雪的样子 —— 栏目专属样式（.c02- 前缀） */
+
+.c02-showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr);
+  gap: clamp(1.4rem, 4vw, 3rem);
+  align-items: center;
+  margin: 1.5rem 0 3.5rem;
+  padding: clamp(1rem, 2.4vw, 2.4rem);
+  border: 1px solid rgba(169, 199, 218, .22);
+  background:
+    radial-gradient(70% 80% at 25% 30%, rgba(62, 106, 130, .32), transparent 65%),
+    linear-gradient(145deg, #07131f, #10293a);
+  color: #edf6fb;
+}
+
+.c02-stage-wrap { min-width: 0; }
+
+.c02-stage {
+  position: relative;
+  width: 100%;
+  max-width: 610px;
+  margin-inline: auto;
+  aspect-ratio: 1 / 1;
+  perspective: 1150px;
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+  outline-offset: 4px;
+}
+.c02-stage:active { cursor: grabbing; }
+
+.c02-aura {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(173, 220, 244, .24), rgba(71, 130, 164, .10) 34%, transparent 67%);
+  pointer-events: none;
+}
+
+.c02-crystal {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transform: rotateX(2deg) rotateY(-16deg);
+  will-change: transform;
+  pointer-events: none;
+}
+
+.c02-layer {
+  position: absolute;
+  inset: 0;
+  background-image: url("../Images/02-shape/snow-crystal.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  pointer-events: none;
+}
+.c02-layer--mid { transform: translateZ(0); opacity: 1; filter: drop-shadow(0 0 14px rgba(164, 221, 250, .45)); }
+.c02-layer--b1 { transform: translateZ(-20px); opacity: .40; }
+.c02-layer--b2 { transform: translateZ(-40px); opacity: .23; filter: blur(1.2px); }
+.c02-layer--f1 { transform: translateZ(20px); opacity: .40; }
+.c02-layer--f2 { transform: translateZ(40px); opacity: .22; filter: blur(1.2px); }
+
+.c02-sheen {
+  position: absolute;
+  inset: 20%;
+  border-radius: 50%;
+  background: linear-gradient(125deg, transparent 28%, rgba(255, 255, 255, .11) 47%, rgba(255, 255, 255, .03) 51%, transparent 65%);
+  transform: translateZ(46px);
+  pointer-events: none;
+}
+
+.c02-dragtag {
+  position: absolute;
+  left: 50%;
+  bottom: 10px;
+  z-index: 2;
+  margin: 0;
+  padding: .15rem .8rem;
+  transform: translateX(-50%);
+  border: 1px solid rgba(190, 227, 246, .24);
+  border-radius: 999px;
+  color: rgba(215, 239, 250, .66);
+  font-size: .72rem;
+  letter-spacing: .1em;
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity .3s;
+}
+.c02-stage.is-touched .c02-dragtag { opacity: 0; }
+
+.c02-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem .7rem;
+  max-width: 610px;
+  margin: .6rem auto 0;
+}
+.c02-btn {
+  padding: .36rem .9rem;
+  border: 1px solid rgba(187, 222, 242, .45);
+  border-radius: 999px;
+  background: transparent;
+  color: #e1f2fb;
+  font-size: .8rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.c02-btn:hover { background: rgba(169, 199, 218, .17); }
+.c02-btn[aria-pressed="true"] { background: rgba(169, 199, 218, .28); border-color: #d7effb; }
+.c02-readout {
+  margin-left: auto;
+  color: rgba(213, 236, 248, .6);
+  font-size: .74rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.c02-help {
+  max-width: 610px;
+  margin: .55rem auto 0;
+  color: rgba(213, 236, 248, .54);
+  font-size: .76rem;
+  line-height: 1.6;
+}
+
+.c02-copy h2 {
+  margin: .4rem 0 1rem;
+  font-size: clamp(1.7rem, 2.8vw, 2.45rem);
+  font-weight: 500;
+  letter-spacing: .04em;
+  color: #f4fafd;
+}
+.c02-copy p { color: #c5dbe8; }
+.c02-facts {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: .5rem;
+  margin: 1.4rem 0 1.2rem;
+  border-top: 1px solid rgba(190, 222, 240, .2);
+  border-bottom: 1px solid rgba(190, 222, 240, .2);
+}
+.c02-facts > div { padding: .7rem 0 .65rem; }
+.c02-facts dt {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.5;
+  color: #e8f6fd;
+}
+.c02-facts dd { margin: 0; color: rgba(197, 219, 232, .64); font-size: .75rem; line-height: 1.5; }
+.c02-small { font-size: .8rem; line-height: 1.8; color: rgba(197, 219, 232, .64) !important; }
+
+.c02-more { margin-top: 3.6rem; }
+
+/* —— 内容页 —— */
+.c02-article { max-width: 75ch; }
+.c02-article h2 { margin-top: 2.1em; }
+.c02-article .c02-key { font-family: var(--font-display); font-size: 1.22rem; }
+.c02-mini-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: .75rem;
+  margin: 1.4rem 0 2rem;
+}
+.c02-mini-gallery figure { margin: 0; padding: .7rem .6rem .6rem; border: 1px solid var(--c-line); background: var(--c-card); text-align: center; }
+.c02-mini-gallery img { display: block; width: 100%; max-width: 145px; margin: 0 auto .3rem; }
+.c02-mini-gallery figcaption { margin: 0; font-size: .8rem; line-height: 1.6; }
+.c02-mini-gallery strong { display: block; font-family: var(--font-display); font-size: 1.06rem; color: var(--c-ink); }
+
+.c02-pull { font-family: var(--font-display); font-size: 1.3rem; line-height: 1.9; }
+
+@media (max-width: 900px) {
+  .c02-showcase { grid-template-columns: 1fr; }
+  .c02-copy { padding: 0 .3rem .8rem; }
+  .c02-stage { max-width: 560px; }
+  .c02-controls, .c02-help { max-width: 560px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .c02-crystal { will-change: auto; }
+}
+
+.c02-quote-cn { display: block; margin-top: .35rem; font-family: var(--font-body); font-size: .82rem; color: var(--c-ink-soft); letter-spacing: .02em; }

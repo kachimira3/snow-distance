@@ -1,0 +1,141 @@
+/* 01 · 雪从哪里来 —— 栏目专属样式（类名以 .c01- 开头） */
+
+.c01-intro { max-width: 74ch; }
+.c01-lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: .8rem;
+}
+
+/* 栏目首页：五篇手记的目录 */
+.c01-route {
+  list-style: none;
+  margin: 2.2rem 0 2rem;
+  padding: 0;
+  border-top: 1px solid var(--c-line-strong);
+}
+.c01-route li { border-bottom: 1px solid var(--c-line); }
+.c01-route a {
+  display: flex;
+  align-items: baseline;
+  gap: 1.2rem;
+  padding: 1.05rem .4rem;
+  color: inherit;
+  text-decoration: none;
+  transition: background .18s var(--ease), padding-left .18s var(--ease);
+}
+.c01-route a:hover { background: rgba(169, 199, 218, .16); padding-left: .8rem; color: inherit; }
+.c01-route__no {
+  flex: none;
+  width: 2.2rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  color: var(--c-ice-deep);
+  font-variant-numeric: tabular-nums;
+}
+.c01-route__body { display: flex; flex-direction: column; gap: .2rem; }
+.c01-route__body strong { font-family: var(--font-display); font-size: 1.16rem; font-weight: 600; line-height: 1.5; }
+.c01-route__body span { color: var(--c-ink-soft); font-size: .9rem; line-height: 1.65; }
+
+/* 四步流程 */
+.c01-steps { list-style: none; counter-reset: c01step; padding: 0; margin: 1.8rem 0 2rem; }
+.c01-steps > li {
+  position: relative;
+  counter-increment: c01step;
+  padding: 1rem 0 1.1rem 3.8rem;
+  border-top: 1px solid var(--c-line);
+}
+.c01-steps > li:last-child { border-bottom: 1px solid var(--c-line); }
+.c01-steps > li::before {
+  content: "0" counter(c01step);
+  position: absolute;
+  left: 0;
+  top: 1.05rem;
+  color: var(--c-ice-deep);
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  line-height: 1.3;
+  font-variant-numeric: tabular-nums;
+}
+.c01-steps h3 { margin: .05rem 0 .25rem; font-size: 1.2rem; }
+.c01-steps p { margin: 0; color: var(--c-ink-soft); }
+
+/* 文字版流程条 */
+.c01-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem .9rem;
+  margin: 2rem 0;
+  padding: 1rem .5rem;
+  border-top: 1px solid var(--c-line);
+  border-bottom: 1px solid var(--c-line);
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  text-align: center;
+}
+.c01-flow i { font-style: normal; color: var(--c-ice-deep); }
+.c01-flow--soft { font-family: var(--font-body); font-size: .95rem; background: rgba(169, 199, 218, .12); }
+
+/* 表格 */
+.c01-table-wrap { overflow-x: auto; margin: 1.2rem 0 2rem; }
+.c01-table { min-width: 660px; font-size: .86rem; }
+.c01-table caption { text-align: left; color: var(--c-ink-soft); font-size: .82rem; padding-bottom: .45rem; }
+.c01-table th[scope="row"] { white-space: nowrap; font-family: var(--font-display); font-weight: 600; font-size: 1.02rem; }
+.c01-table td { color: var(--c-ink-soft); }
+.c01-pinyin { font-size: .72rem; color: var(--c-ink-soft); font-weight: 400; margin-left: .3em; }
+
+/* 小注 quote */
+.c01-bigquote {
+  margin: 0 0 2.3rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 2.5vw, 1.9rem);
+  line-height: 1.6;
+}
+.c01-bigquote span { display: inline-block; margin-top: .7rem; font-family: var(--font-body); font-size: .95rem; color: var(--c-ink-soft); line-height: 1.9; }
+
+/* 温度层示意 */
+.c01-tempfig {
+  margin: 2.2rem 0 2.5rem;
+  padding: 1.1rem 1rem 1.2rem;
+  border: 1px solid var(--c-line);
+  background: var(--c-card);
+}
+.c01-tempfig figcaption { margin-top: 0; margin-bottom: .9rem; }
+.c01-tempgrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.c01-tempcol h3 { margin: 0 0 .5rem; text-align: center; font-size: 1.2rem; }
+.c01-tempbar {
+  display: flex;
+  flex-direction: column;
+  height: 200px;
+  border: 1px solid var(--c-line);
+  overflow: hidden;
+  font-size: .78rem;
+  line-height: 1.3;
+}
+.c01-tempbar span { display: flex; align-items: center; justify-content: center; flex: 1; text-align: center; padding: .2rem; }
+.c01-cold { background: #dbe9f3; color: #29495e; }
+.c01-warm { background: #eed3ad; color: #6d481d; }
+.c01-tempcol:nth-child(3) .c01-tempbar .c01-warm { flex: 2.6; }
+.c01-tempcol p { margin: .55rem 0 0; font-size: .8rem; color: var(--c-ink-soft); text-align: center; line-height: 1.6; }
+
+/* 三个概念小卡 */
+.c01-three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.6rem 0 2.2rem; }
+.c01-three > div { padding: .95rem 1rem; border-top: 2px solid var(--c-ice-deep); background: var(--c-card); }
+.c01-three h3 { margin: 0 0 .3rem; font-size: 1.15rem; }
+.c01-three p { margin: 0; font-size: .86rem; color: var(--c-ink-soft); line-height: 1.7; }
+
+.c01-grade { max-width: 30rem; }
+.c01-grade caption { text-align: left; margin-bottom: .4rem; }
+
+@media (max-width: 680px) {
+  .c01-tempgrid { grid-template-columns: 1fr; }
+  .c01-tempcol { display: grid; grid-template-columns: 4rem 1fr; gap: .2rem .8rem; align-items: center; }
+  .c01-tempcol h3 { margin: 0; }
+  .c01-tempcol p { grid-column: 2; margin-top: 0; text-align: left; }
+  .c01-tempbar { grid-row: span 2; height: 150px; }
+  .c01-three { grid-template-columns: 1fr; }
+  .c01-route a { gap: .7rem; }
+}

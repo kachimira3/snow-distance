@@ -1,0 +1,202 @@
+/* 03 · 雪的诗文 —— 栏目专属样式（.c03- 前缀） */
+
+.c03-cover {
+  position: relative;
+  margin: 1.2rem 0 2.5rem;
+  padding: clamp(2rem, 5vw, 3.6rem) 1rem clamp(1.6rem, 3vw, 2.4rem);
+  border-top: 1px solid var(--c-line-strong);
+  border-bottom: 1px solid var(--c-line);
+  text-align: center;
+}
+.c03-cover .eyebrow { margin-bottom: 1.2rem; }
+.c03-cover-quote {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 5vw, 4.1rem);
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: .12em;
+  color: var(--c-ink);
+}
+.c03-cover-from { margin: 1rem 0 0; color: var(--c-ink-soft); font-size: .86rem; letter-spacing: .08em; }
+
+.c03-intro { max-width: 74ch; }
+.c03-intro p { font-size: 1.02rem; }
+.c03-howto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem .7rem;
+  margin: 1.4rem 0 1.8rem;
+  color: var(--c-ink-soft);
+  font-size: .82rem;
+}
+.c03-howto span {
+  padding: .25rem .85rem;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  background: rgba(251, 248, 241, .6);
+}
+.c03-cards { margin-top: 1.4rem; }
+.c03-tip { margin-top: 2.6rem; }
+
+/* 诗卡片 */
+.c03-poem {
+  margin: 3.5rem 0 0;
+  padding-top: 2.1rem;
+  border-top: 1px solid var(--c-line-strong);
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+.c03-poem-head { margin-bottom: .2rem; }
+.c03-poem-title {
+  display: inline;
+  margin: 0;
+  font-size: clamp(1.65rem, 2.7vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: .04em;
+}
+.c03-poem-meta { margin: .45rem 0 0; color: var(--c-ink-soft); font-size: .85rem; letter-spacing: .03em; }
+.c03-fulltitle { margin: .25rem 0 0; color: var(--c-ink-soft); font-size: .78rem; line-height: 1.7; }
+
+.c03-poem-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 1.2rem 2rem;
+}
+.c03-poem-text { min-width: 0; }
+.c03-poem-text p {
+  margin: 1.15rem 0 1.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.22rem, 1.9vw, 1.5rem);
+  line-height: 2.1;
+  letter-spacing: .08em;
+  color: var(--c-ink);
+}
+.c03-poem-tools { padding-top: 1.65rem; text-align: center; }
+.c03-listen {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5em;
+  padding: .42em 1.05em .46em;
+  border: 1px solid var(--c-ice-deep);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--c-ice-deep);
+  font-family: var(--font-body);
+  font-size: .85rem;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: background .18s var(--ease), color .18s var(--ease);
+}
+.c03-listen:hover, .c03-listen.is-playing { background: var(--c-ice-deep); color: #fff; }
+.c03-listen-icon { font-size: .68em; line-height: 1; letter-spacing: -.05em; }
+.c03-listen-note { margin: .45rem 0 0; color: var(--c-ink-soft); font-size: .69rem; text-align: center; white-space: nowrap; }
+
+.c03-poem-notes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: .9rem 2rem;
+  margin-top: .2rem;
+}
+.c03-notes-block {
+  grid-column: 1 / -1;
+  padding: .85rem 1.05rem .8rem;
+  border-left: 2px solid var(--c-ice-deep);
+  background: rgba(251, 248, 241, .66);
+}
+.c03-poem-notes h3 {
+  margin: 0 0 .35rem;
+  color: var(--c-seal);
+  font-family: var(--font-body);
+  font-size: .76rem;
+  font-weight: 700;
+  letter-spacing: .15em;
+}
+.c03-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .18rem 1.5rem; margin: 0; }
+.c03-note { display: flex; align-items: baseline; gap: .5rem; margin: 0; }
+.c03-note dt { flex: none; font-family: var(--font-display); font-size: .95rem; font-weight: 600; }
+.c03-note dd { margin: 0; color: var(--c-ink-soft); font-size: .8rem; line-height: 1.7; }
+.c03-trans-block, .c03-take-block { border-top: 1px solid var(--c-line); padding-top: .65rem; }
+.c03-trans-block p, .c03-take-block p { margin: 0; font-size: .93rem; line-height: 1.88; }
+
+/* 湖心亭看雪 */
+.c03-prose-lead {
+  max-width: 76ch;
+  margin: 1.5rem 0 1rem;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  line-height: 2.05;
+  letter-spacing: .025em;
+}
+.c03-prose-lead p { margin: 0 0 1.1rem; }
+.c03-poem-tools--prose { display: flex; align-items: center; gap: .9rem; text-align: left; padding-top: 0; }
+.c03-poem-tools--prose .c03-listen-note { margin: 0; }
+
+/* 随笔 */
+.c03-key { font-family: var(--font-display); font-size: 1.25rem; }
+.c03-verse-from { margin: -1rem 0 1.9rem; color: var(--c-ink-soft); font-size: .82rem; }
+.c03-verse-from a { margin-left: .4rem; }
+.c03-essay h2 { font-size: 1.45rem; margin-top: 2.5em; }
+
+/* 飞花令 */
+.c03-quiz {
+  margin: 1.4rem 0 2.4rem;
+  padding: clamp(1rem, 2.6vw, 1.8rem);
+  border: 1px solid var(--c-line-strong);
+  background:
+    linear-gradient(180deg, rgba(251, 248, 241, .92), rgba(251, 248, 241, .68));
+}
+.c03-quiz-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .9rem; }
+.c03-quiz-top .eyebrow { margin: 0; }
+.c03-quiz-progress { margin: 0; color: var(--c-ink-soft); font-size: .8rem; }
+.c03-quiz-score { margin: 0 0 0 auto; color: var(--c-ice-deep); font-size: .8rem; }
+.c03-quiz-line {
+  margin: 1.2rem 0 1.1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.05rem);
+  line-height: 1.75;
+  letter-spacing: .04em;
+}
+.c03-options { display: grid; grid-template-columns: 1fr 1fr; gap: .65rem; }
+.c03-option {
+  padding: .62rem .9rem;
+  border: 1px solid var(--c-line-strong);
+  background: transparent;
+  color: var(--c-ink);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: left;
+  cursor: pointer;
+  transition: background .16s var(--ease), border-color .16s var(--ease);
+}
+.c03-option:hover:not(:disabled) { border-color: var(--c-ice-deep); background: rgba(169, 199, 218, .22); }
+.c03-option.is-correct { border-color: #2e6d58; background: #dcefe6; color: #194a3b; }
+.c03-option.is-wrong { border-color: var(--c-seal); color: var(--c-seal); text-decoration: line-through; opacity: .68; }
+.c03-option:disabled { cursor: default; }
+.c03-feedback { min-height: 1.8em; margin: .7rem 0 .2rem; font-size: .9rem; }
+.c03-feedback.is-correct { color: #1d5c48; }
+.c03-feedback.is-wrong { color: var(--c-seal); }
+.c03-next { margin-top: .3rem; }
+.c03-quiz.is-done .c03-quiz-line, .c03-quiz.is-done .c03-options, .c03-quiz.is-done .c03-feedback, .c03-quiz.is-done .c03-next { display: none; }
+.c03-quiz-result { padding: .8rem 0 1rem; }
+.c03-result-label { margin: 0; color: var(--c-seal); font-size: .8rem; letter-spacing: .08em; }
+.c03-result-text { margin: .4rem 0 1rem; font-family: var(--font-display); font-size: 1.4rem; line-height: 1.7; }
+
+.c03-quiz-list { margin: 1.8rem 0 2.4rem; }
+.c03-quiz-list summary { cursor: pointer; font-family: var(--font-display); font-size: 1.15rem; }
+.c03-quiz-list ol { margin: .7rem 0 0; padding-left: 1.5em; color: var(--c-ink-soft); font-size: .9rem; line-height: 1.9; }
+.c03-quiz-list h2 { font-size: 1.1rem; }
+.c03-credits { color: var(--c-ink-soft); font-size: .78rem; }
+
+@media (max-width: 720px) {
+  .c03-poem-main { grid-template-columns: 1fr; gap: 0; }
+  .c03-poem-tools { padding-top: 0; text-align: left; }
+  .c03-poem-tools .c03-listen-note { text-align: left; }
+  .c03-poem-tools--prose { flex-wrap: wrap; }
+  .c03-poem-notes { grid-template-columns: 1fr; gap: .8rem; }
+  .c03-options { grid-template-columns: 1fr; }
+  .c03-poem-text p { font-size: 1.22rem; letter-spacing: .03em; }
+  .c03-cover-quote { letter-spacing: .06em; }
+}

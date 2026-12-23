@@ -1,0 +1,16 @@
+/* 设计手记 */
+.about-article { max-width: 74ch; }
+.about-route { counter-reset: aboutstep; list-style: none; padding: 0; margin: 1.5rem 0 1.8rem; }
+.about-route li { position: relative; padding: .55rem 0 .55rem 2.6rem; border-bottom: 1px solid var(--c-line); }
+.about-route li::before { counter-increment: aboutstep; content: counter(aboutstep) "."; position: absolute; left: 0; top: .5rem; color: var(--c-ice-deep); font-family: var(--font-display); font-size: 1.15rem; }
+.about-swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; margin: 1.5rem 0 2rem; font-size: .76rem; }
+.about-swatches span { display: block; padding: 1.3rem .55rem .55rem; background: var(--sw); color: #fff; border: 1px solid var(--c-line); }
+.about-swatches span:nth-child(2) { color: var(--c-ink); }
+.about-swatches small { display: block; font-size: .7em; opacity: .75; }
+@media (max-width: 600px) { .about-swatches { grid-template-columns: 1fr 1fr; } }
+
+.refs { max-width: 78ch; }
+.refs h2 { margin-top: 2.2em; }
+.refs ul { padding-left: 1.3em; }
+.refs li { margin: .45em 0; font-size: .93rem; line-height: 1.8; }
+.refs-note { color: var(--c-ink-soft); font-size: .85rem; }

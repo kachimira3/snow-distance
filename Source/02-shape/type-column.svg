@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="柱状雪晶图标">
+<g fill="none" stroke="#3e6a82" stroke-linecap="round" stroke-linejoin="round">
+  <polygon points="90,16 126,38 126,142 90,164 54,142 54,38" fill="rgba(169,199,218,.16)" stroke-width="2.4"/>
+  <polygon points="90,16 126,38 90,58 54,38" fill="rgba(169,199,218,.26)" stroke-width="1.4"/>
+  <path d="M90 58V164 M54 38L90 58L126 38" stroke-width="1.4"/>
+  <path d="M68 48L68 130 M112 48L112 130" opacity=".55" stroke-width="1"/>
+</g>
+</svg>

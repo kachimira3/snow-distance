@@ -1,0 +1,262 @@
+{
+  "site": "雪的距离",
+  "tagline": "从云端到掌心，一场雪要走多远",
+  "columns": [
+    {
+      "id": "01-origin",
+      "num": "01",
+      "name": "雪从哪里来",
+      "short": "来处",
+      "lead": "云里的水汽要走多远，才落成我们面前的一场雪？",
+      "pages": [
+        {
+          "file": "index.html",
+          "title": "雪从哪里来",
+          "desc": "栏目首页：五个问题，跟着水汽从云里走一趟。"
+        },
+        {
+          "file": "01-formation.html",
+          "title": "雪是怎样形成的",
+          "desc": "水汽怎样变成冰晶和雪花，以及“雪是冻住的雨”错在哪儿。"
+        },
+        {
+          "file": "02-crystal-growth.html",
+          "title": "云里长大：雪晶的一生",
+          "desc": "过冷水、凝华与碰并：一粒冰晶在云里怎样长大。"
+        },
+        {
+          "file": "03-snow-rain-hail.html",
+          "title": "雪、霰、雹、雨夹雪：到底怎么分",
+          "desc": "雪、霰、冰雹、冰粒、雨夹雪，一次分清。"
+        },
+        {
+          "file": "04-temperature.html",
+          "title": "下雪，非得 0℃ 以下吗",
+          "desc": "0℃ 线、逆温层和湿球温度：为什么地面不太冷也能下雪。"
+        },
+        {
+          "file": "05-measure.html",
+          "title": "一场雪有多大：雪深与降雪量",
+          "desc": "降雪量、积雪深度、雪压——一场雪到底有多大。"
+        }
+      ]
+    },
+    {
+      "id": "02-shape",
+      "num": "02",
+      "name": "雪的样子",
+      "short": "晶形",
+      "lead": "一片雪晶的六个方向，藏着冰的秩序。",
+      "pages": [
+        {
+          "file": "index.html",
+          "title": "雪的样子",
+          "desc": "转动一片大雪晶，从六个方向看它的对称与细节。"
+        },
+        {
+          "file": "01-six-fold.html",
+          "title": "为什么雪花是六角的",
+          "desc": "水分子、六方冰晶：雪花的六角形从哪里来。"
+        },
+        {
+          "file": "02-types.html",
+          "title": "雪晶图鉴",
+          "desc": "星状枝晶、板状、针状、柱状……雪晶图鉴。"
+        },
+        {
+          "file": "03-photography.html",
+          "title": "看见雪晶的人",
+          "desc": "从本特利到中谷宇吉郎：拍下雪晶的人。"
+        },
+        {
+          "file": "04-artificial-snow.html",
+          "title": "人造雪是怎么来的",
+          "desc": "滑雪场的雪从哪来：雪炮和人造雪的原理。"
+        },
+        {
+          "file": "05-why-white.html",
+          "title": "雪为什么是白的",
+          "desc": "冰是透明的，雪为什么是白的？"
+        }
+      ]
+    },
+    {
+      "id": "03-poetry",
+      "num": "03",
+      "name": "雪的诗文",
+      "short": "诗页",
+      "lead": "雪落在诗里，成了冬天最轻的声音。",
+      "pages": [
+        {
+          "file": "index.html",
+          "title": "雪的诗文",
+          "desc": "读雪的诗与文：原文、注释、小译和 AI 朗读。"
+        },
+        {
+          "file": "01-tang-poems.html",
+          "title": "唐诗里的雪",
+          "desc": "唐诗里的雪：江雪、别董大、春雪、夜雪……"
+        },
+        {
+          "file": "02-song-poems.html",
+          "title": "宋诗里的雪",
+          "desc": "宋诗里的雪：梅雪争春，寒夜客来。"
+        },
+        {
+          "file": "03-ci-and-prose.html",
+          "title": "词与文里的雪",
+          "desc": "词与文里的雪：《湖心亭看雪》《渔家傲》。"
+        },
+        {
+          "file": "04-imagery.html",
+          "title": "雪的四种意象",
+          "desc": "独钓、夜归、寻梅、送友：古典诗里的雪意象。"
+        },
+        {
+          "file": "05-feihualing.html",
+          "title": "雪字飞花令",
+          "desc": "雪字飞花令：带「雪」的诗句，你还能接几句？"
+        }
+      ]
+    },
+    {
+      "id": "04-stories",
+      "num": "04",
+      "name": "雪的故事",
+      "short": "旧事",
+      "lead": "史书里、传说里、虚构里，都下过雪。",
+      "pages": [
+        {
+          "file": "index.html",
+          "title": "雪的故事",
+          "desc": "四则史载、一则虚构——像语文课本一样读雪的故事。"
+        },
+        {
+          "file": "01-yong-xu.html",
+          "title": "谢道韫：未若柳絮因风起",
+          "desc": "谢道韫的“未若柳絮因风起”，为什么成了咏雪的千古名句。"
+        },
+        {
+          "file": "02-chengmen-lixue.html",
+          "title": "程门立雪",
+          "desc": "程门立雪：门外深一尺的雪，和一段尊师重道的故事。"
+        },
+        {
+          "file": "03-fang-dai.html",
+          "title": "王子猷雪夜访戴",
+          "desc": "雪夜访戴：乘兴而行，兴尽而返。"
+        },
+        {
+          "file": "04-cai-zhou.html",
+          "title": "李愬雪夜入蔡州",
+          "desc": "李愬雪夜入蔡州：一场雪，怎样掩住一支军队的脚步声。"
+        },
+        {
+          "file": "05-fictional-snow.html",
+          "title": "虚构的雪：六月雪、雪女与卖火柴的小女孩",
+          "desc": "从《窦娥冤》到安徒生：虚构里的雪。"
+        }
+      ]
+    },
+    {
+      "id": "05-after",
+      "num": "05",
+      "name": "雪的归处",
+      "short": "归处",
+      "lead": "雪落下来之后，去了哪里？",
+      "pages": [
+        {
+          "file": "index.html",
+          "title": "雪的归处",
+          "desc": "雪落下来以后：融化、雪线、冰川、河流与气候。"
+        },
+        {
+          "file": "01-melting.html",
+          "title": "雪化了以后",
+          "desc": "化雪为什么冷，融水去了哪里。"
+        },
+        {
+          "file": "02-snowline.html",
+          "title": "雪线：山上的雪到哪儿",
+          "desc": "雪线：为什么山上的雪能留住。"
+        },
+        {
+          "file": "03-glacier.html",
+          "title": "冰川：会流动的雪",
+          "desc": "冰川：会流动的雪。"
+        },
+        {
+          "file": "04-snow-water.html",
+          "title": "融雪与河流",
+          "desc": "融雪与河流：雪水怎样成为大河的补给。"
+        },
+        {
+          "file": "05-less-snow.html",
+          "title": "雪少了：气候与积雪",
+          "desc": "雪少了：气候变暖与越来越少的积雪。"
+        }
+      ]
+    },
+    {
+      "id": "06-game",
+      "num": "06",
+      "name": "接雪",
+      "short": "小游戏",
+      "lead": "接住十格雪花，堆一个自己的雪人。",
+      "pages": [
+        {
+          "file": "index.html",
+          "title": "接雪",
+          "desc": "接住 10 个小雪片，走到雪地边按提示键，堆一个雪人。"
+        },
+        {
+          "file": "play.html",
+          "title": "接雪小游戏",
+          "desc": "接雪小游戏：10 秒左右能通关的演示版。"
+        },
+        {
+          "file": "how-to-play.html",
+          "title": "玩法与计分",
+          "desc": "怎么玩、怎么计分、键盘与触屏怎么操作。"
+        },
+        {
+          "file": "snowman.html",
+          "title": "雪人图鉴",
+          "desc": "通关后出现的那只雪人，和雪人的画法。"
+        },
+        {
+          "file": "design-note.html",
+          "title": "接雪的制作手记",
+          "desc": "接雪的制作手记：状态机、碰撞检测与时间调校。"
+        },
+        {
+          "file": "credits.html",
+          "title": "素材与参考",
+          "desc": "游戏的素材、出处与致谢。"
+        }
+      ]
+    }
+  ],
+  "standalone": [
+    {
+      "file": "index.html",
+      "title": "首页",
+      "desc": "《雪的距离》：从云端到掌心，一场雪要走多远。"
+    },
+    {
+      "file": "about.html",
+      "title": "设计手记",
+      "desc": "《雪的距离》的选题、设计思路、视觉说明与分工记录。"
+    },
+    {
+      "file": "sources.html",
+      "title": "参考来源",
+      "desc": "全站引用文献、图片来源与授权说明。"
+    },
+    {
+      "file": "search.html",
+      "title": "站内搜索",
+      "desc": "用关键词查找全站内容。"
+    }
+  ]
+}

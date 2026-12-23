@@ -1,0 +1,21 @@
+/* 站内搜索（jQuery AJAX 读取 data/search-index.json） */
+.search-form { display: flex; gap: .6rem; max-width: 720px; margin: 1.4rem 0 .8rem; }
+.search-form input {
+  flex: 1;
+  min-width: 0;
+  padding: .65em .9em;
+  border: 1px solid var(--c-line-strong);
+  border-radius: var(--radius);
+  background: var(--c-card);
+  color: var(--c-ink);
+  font-size: 1rem;
+}
+.search-status { margin: 0 0 .5rem; color: var(--c-ink-soft); font-size: .86rem; min-height: 1.7em; }
+.search-results { list-style: none; max-width: 820px; margin: 1.2rem 0 2rem; padding: 0; }
+.search-results li { padding: .9rem 0 .85rem; border-bottom: 1px solid var(--c-line); }
+.search-result-meta { display: block; margin-bottom: .15rem; color: var(--c-ice-deep); font-size: .76rem; letter-spacing: .04em; }
+.search-result-title { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; color: var(--c-ink); text-decoration: none; }
+.search-result-title:hover { color: var(--c-seal); }
+.search-result-desc { margin: .15rem 0 0; color: var(--c-ink-soft); font-size: .87rem; line-height: 1.75; }
+.search-results mark { padding: .05em .15em; background: #f3e0b8; color: inherit; }
+@media (max-width: 560px) { .search-form { flex-wrap: wrap; } .search-form input { flex-basis: 100%; } }

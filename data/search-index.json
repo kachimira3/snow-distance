@@ -1,0 +1,236 @@
+[
+  {
+    "title": "雪从哪里来",
+    "column": "01 · 雪从哪里来",
+    "href": "01-origin/index.html",
+    "desc": "栏目首页：五个问题，跟着水汽从云里走一趟。"
+  },
+  {
+    "title": "雪是怎样形成的",
+    "column": "01 · 雪从哪里来",
+    "href": "01-origin/01-formation.html",
+    "desc": "水汽怎样变成冰晶和雪花，以及“雪是冻住的雨”错在哪儿。"
+  },
+  {
+    "title": "云里长大：雪晶的一生",
+    "column": "01 · 雪从哪里来",
+    "href": "01-origin/02-crystal-growth.html",
+    "desc": "过冷水、凝华与碰并：一粒冰晶在云里怎样长大。"
+  },
+  {
+    "title": "雪、霰、雹、雨夹雪：到底怎么分",
+    "column": "01 · 雪从哪里来",
+    "href": "01-origin/03-snow-rain-hail.html",
+    "desc": "雪、霰、冰雹、冰粒、雨夹雪，一次分清。"
+  },
+  {
+    "title": "下雪，非得 0℃ 以下吗",
+    "column": "01 · 雪从哪里来",
+    "href": "01-origin/04-temperature.html",
+    "desc": "0℃ 线、逆温层和湿球温度：为什么地面不太冷也能下雪。"
+  },
+  {
+    "title": "一场雪有多大：雪深与降雪量",
+    "column": "01 · 雪从哪里来",
+    "href": "01-origin/05-measure.html",
+    "desc": "降雪量、积雪深度、雪压——一场雪到底有多大。"
+  },
+  {
+    "title": "雪的样子",
+    "column": "02 · 雪的样子",
+    "href": "02-shape/index.html",
+    "desc": "转动一片大雪晶，从六个方向看它的对称与细节。"
+  },
+  {
+    "title": "为什么雪花是六角的",
+    "column": "02 · 雪的样子",
+    "href": "02-shape/01-six-fold.html",
+    "desc": "水分子、六方冰晶：雪花的六角形从哪里来。"
+  },
+  {
+    "title": "雪晶图鉴",
+    "column": "02 · 雪的样子",
+    "href": "02-shape/02-types.html",
+    "desc": "星状枝晶、板状、针状、柱状……雪晶图鉴。"
+  },
+  {
+    "title": "看见雪晶的人",
+    "column": "02 · 雪的样子",
+    "href": "02-shape/03-photography.html",
+    "desc": "从本特利到中谷宇吉郎：拍下雪晶的人。"
+  },
+  {
+    "title": "人造雪是怎么来的",
+    "column": "02 · 雪的样子",
+    "href": "02-shape/04-artificial-snow.html",
+    "desc": "滑雪场的雪从哪来：雪炮和人造雪的原理。"
+  },
+  {
+    "title": "雪为什么是白的",
+    "column": "02 · 雪的样子",
+    "href": "02-shape/05-why-white.html",
+    "desc": "冰是透明的，雪为什么是白的？"
+  },
+  {
+    "title": "雪的诗文",
+    "column": "03 · 雪的诗文",
+    "href": "03-poetry/index.html",
+    "desc": "读雪的诗与文：原文、注释、小译和 AI 朗读。"
+  },
+  {
+    "title": "唐诗里的雪",
+    "column": "03 · 雪的诗文",
+    "href": "03-poetry/01-tang-poems.html",
+    "desc": "唐诗里的雪：江雪、别董大、春雪、夜雪……"
+  },
+  {
+    "title": "宋诗里的雪",
+    "column": "03 · 雪的诗文",
+    "href": "03-poetry/02-song-poems.html",
+    "desc": "宋诗里的雪：梅雪争春，寒夜客来。"
+  },
+  {
+    "title": "词与文里的雪",
+    "column": "03 · 雪的诗文",
+    "href": "03-poetry/03-ci-and-prose.html",
+    "desc": "词与文里的雪：《湖心亭看雪》《渔家傲》。"
+  },
+  {
+    "title": "雪的四种意象",
+    "column": "03 · 雪的诗文",
+    "href": "03-poetry/04-imagery.html",
+    "desc": "独钓、夜归、寻梅、送友：古典诗里的雪意象。"
+  },
+  {
+    "title": "雪字飞花令",
+    "column": "03 · 雪的诗文",
+    "href": "03-poetry/05-feihualing.html",
+    "desc": "雪字飞花令：带「雪」的诗句，你还能接几句？"
+  },
+  {
+    "title": "雪的故事",
+    "column": "04 · 雪的故事",
+    "href": "04-stories/index.html",
+    "desc": "四则史载、一则虚构——像语文课本一样读雪的故事。"
+  },
+  {
+    "title": "谢道韫：未若柳絮因风起",
+    "column": "04 · 雪的故事",
+    "href": "04-stories/01-yong-xu.html",
+    "desc": "谢道韫的“未若柳絮因风起”，为什么成了咏雪的千古名句。"
+  },
+  {
+    "title": "程门立雪",
+    "column": "04 · 雪的故事",
+    "href": "04-stories/02-chengmen-lixue.html",
+    "desc": "程门立雪：门外深一尺的雪，和一段尊师重道的故事。"
+  },
+  {
+    "title": "王子猷雪夜访戴",
+    "column": "04 · 雪的故事",
+    "href": "04-stories/03-fang-dai.html",
+    "desc": "雪夜访戴：乘兴而行，兴尽而返。"
+  },
+  {
+    "title": "李愬雪夜入蔡州",
+    "column": "04 · 雪的故事",
+    "href": "04-stories/04-cai-zhou.html",
+    "desc": "李愬雪夜入蔡州：一场雪，怎样掩住一支军队的脚步声。"
+  },
+  {
+    "title": "虚构的雪：六月雪、雪女与卖火柴的小女孩",
+    "column": "04 · 雪的故事",
+    "href": "04-stories/05-fictional-snow.html",
+    "desc": "从《窦娥冤》到安徒生：虚构里的雪。"
+  },
+  {
+    "title": "雪的归处",
+    "column": "05 · 雪的归处",
+    "href": "05-after/index.html",
+    "desc": "雪落下来以后：融化、雪线、冰川、河流与气候。"
+  },
+  {
+    "title": "雪化了以后",
+    "column": "05 · 雪的归处",
+    "href": "05-after/01-melting.html",
+    "desc": "化雪为什么冷，融水去了哪里。"
+  },
+  {
+    "title": "雪线：山上的雪到哪儿",
+    "column": "05 · 雪的归处",
+    "href": "05-after/02-snowline.html",
+    "desc": "雪线：为什么山上的雪能留住。"
+  },
+  {
+    "title": "冰川：会流动的雪",
+    "column": "05 · 雪的归处",
+    "href": "05-after/03-glacier.html",
+    "desc": "冰川：会流动的雪。"
+  },
+  {
+    "title": "融雪与河流",
+    "column": "05 · 雪的归处",
+    "href": "05-after/04-snow-water.html",
+    "desc": "融雪与河流：雪水怎样成为大河的补给。"
+  },
+  {
+    "title": "雪少了：气候与积雪",
+    "column": "05 · 雪的归处",
+    "href": "05-after/05-less-snow.html",
+    "desc": "雪少了：气候变暖与越来越少的积雪。"
+  },
+  {
+    "title": "接雪",
+    "column": "06 · 接雪",
+    "href": "06-game/index.html",
+    "desc": "接住 10 个小雪片，走到雪地边按提示键，堆一个雪人。"
+  },
+  {
+    "title": "接雪小游戏",
+    "column": "06 · 接雪",
+    "href": "06-game/play.html",
+    "desc": "接雪小游戏：10 秒左右能通关的演示版。"
+  },
+  {
+    "title": "玩法与计分",
+    "column": "06 · 接雪",
+    "href": "06-game/how-to-play.html",
+    "desc": "怎么玩、怎么计分、键盘与触屏怎么操作。"
+  },
+  {
+    "title": "雪人图鉴",
+    "column": "06 · 接雪",
+    "href": "06-game/snowman.html",
+    "desc": "通关后出现的那只雪人，和雪人的画法。"
+  },
+  {
+    "title": "接雪的制作手记",
+    "column": "06 · 接雪",
+    "href": "06-game/design-note.html",
+    "desc": "接雪的制作手记：状态机、碰撞检测与时间调校。"
+  },
+  {
+    "title": "素材与参考",
+    "column": "06 · 接雪",
+    "href": "06-game/credits.html",
+    "desc": "游戏的素材、出处与致谢。"
+  },
+  {
+    "title": "首页",
+    "column": "本站",
+    "href": "index.html",
+    "desc": "《雪的距离》：从云端到掌心，一场雪要走多远。"
+  },
+  {
+    "title": "设计手记",
+    "column": "本站",
+    "href": "about.html",
+    "desc": "《雪的距离》的选题、设计思路、视觉说明与分工记录。"
+  },
+  {
+    "title": "参考来源",
+    "column": "本站",
+    "href": "sources.html",
+    "desc": "全站引用文献、图片来源与授权说明。"
+  }
+]

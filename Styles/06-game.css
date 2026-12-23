@@ -1,0 +1,179 @@
+/* 06 · 接雪 —— 栏目首页、规则页与游戏专属样式（.c06- 前缀） */
+
+.c06-key { font-family: var(--font-display); font-size: 1.25rem; line-height: 1.75; }
+.c06-article { max-width: 74ch; }
+.c06-article kbd, .c06-step-list kbd, .c06-legend kbd, .c06-prompt kbd {
+  display: inline-block;
+  min-width: 1.7em;
+  padding: .05em .45em;
+  border: 1px solid var(--c-line-strong);
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: var(--c-card);
+  font-family: inherit;
+  font-size: .86em;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.c06-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(180px, .75fr);
+  gap: 2.5rem;
+  align-items: center;
+  padding: .8rem 0 2rem;
+  border-bottom: 1px solid var(--c-line);
+}
+.c06-hero-title { margin: .2rem 0 1rem; font-size: clamp(2rem, 4vw, 3.15rem); font-weight: 500; line-height: 1.35; }
+.c06-hero-lead { max-width: 44ch; font-size: 1.02rem; }
+.c06-hero-meta { margin: .5rem 0 0; color: var(--c-ink-soft); font-size: .8rem; }
+.c06-hero-art { margin: 0; justify-self: center; width: min(100%, 270px); }
+.c06-hero-art img { display: block; width: 100%; height: auto; }
+.c06-hero-art figcaption { margin-top: .4rem; color: var(--c-ink-soft); font-size: .76rem; text-align: center; }
+
+.c06-steps { padding-top: 2.3rem; }
+.c06-steps h2 { margin: 0 0 1rem; font-size: clamp(1.6rem, 2.8vw, 2.2rem); font-weight: 500; }
+.c06-step-list { list-style: none; margin: 0 0 2.4rem; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.c06-step-list li { position: relative; padding: 1.2rem 1rem .2rem; border-top: 2px solid var(--c-ice-deep); }
+.c06-step-num { font-family: var(--font-display); font-size: 1.5rem; color: var(--c-ice-deep); }
+.c06-step-list h3 { margin: .1rem 0 .3rem; font-size: 1.35rem; }
+.c06-step-list p { margin: 0; color: var(--c-ink-soft); font-size: .9rem; line-height: 1.8; }
+.c06-more { margin-top: 1.2rem; }
+
+.c06-snowman-figure { max-width: 380px; margin: 1rem auto 1.8rem; text-align: center; }
+.c06-snowman-figure img { display: block; width: 100%; height: auto; margin-inline: auto; }
+.c06-snowman-figure figcaption { margin-top: .2rem; color: var(--c-ink-soft); font-size: .8rem; }
+.c06-snowman-figure figcaption span { display: block; font-size: .72rem; opacity: .8; }
+
+/* —— 游戏页 —— */
+body.page-game .site-footer { margin-top: 2.4rem; }
+.c06-play { max-width: 980px; }
+@media (min-width: 860px) and (max-height: 880px) {
+  .c06-play { max-width: min(980px, calc((100vh - 235px) * 1.6)); margin-inline: auto; }
+}
+.c06-play-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem 1.2rem; padding: 1rem 0 .5rem; }
+.c06-play-head h1 { margin: 0; font-size: clamp(1.7rem, 2.8vw, 2.2rem); line-height: 1.2; }
+.c06-play-head .eyebrow { margin: 0 0 .1rem; }
+.c06-play-head > p { margin: 0 0 0 auto; color: var(--c-ink-soft); font-size: .84rem; }
+
+.c06-hud { display: flex; flex-wrap: wrap; gap: .5rem 1rem; align-items: center; justify-content: space-between; }
+.c06-hud-progress { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.c06-hud-label { color: var(--c-ink-soft); font-size: .76rem; letter-spacing: .08em; }
+.c06-pips { display: flex; gap: 4px; }
+.c06-pip { display: block; width: 20px; height: 11px; border: 1px solid var(--c-line-strong); border-radius: 2px; background: transparent; }
+.c06-pip.is-on { background: var(--c-ice-deep); border-color: var(--c-ice-deep); }
+#c06-progress-text { font-size: .86rem; font-variant-numeric: tabular-nums; }
+.c06-hud-stats { display: flex; flex-wrap: wrap; gap: .3rem 1rem; color: var(--c-ink-soft); font-size: .8rem; }
+.c06-hud-stats strong { color: var(--c-ink); font-variant-numeric: tabular-nums; }
+
+.c06-legend { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1.25rem; margin: .35rem 0 .5rem; color: var(--c-ink-soft); font-size: .78rem; }
+.c06-flake-icon { display: inline-block; width: 1em; margin-right: .25em; color: var(--c-ice-deep); font-style: normal; line-height: 1; vertical-align: -.08em; }
+.c06-flake-icon::before { content: "❄"; font-size: .95em; }
+.c06-flake-icon--big::before { font-size: 1.35em; }
+
+.c06-stage { position: relative; overflow: hidden; border: 1px solid var(--c-line-strong); background: #0b1c2a; }
+#c06-canvas { display: block; width: 100%; height: auto; aspect-ratio: 960 / 600; }
+
+.c06-start-screen {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(5, 17, 28, .72);
+  color: #eef7fb;
+  text-align: center;
+}
+.c06-start-card { max-width: 520px; padding: .8rem; }
+.c06-start-kicker { margin: 0 0 .6rem; color: var(--c-ice); font-size: .75rem; letter-spacing: .2em; }
+.c06-start-card h2 { margin: 0 0 .7rem; font-size: clamp(1.7rem, 4vw, 2.8rem); font-weight: 500; line-height: 1.4; color: #f7fbfd; }
+.c06-start-desc { margin: 0 0 1.1rem; color: #bcd5e3; font-size: .9rem; line-height: 1.8; }
+.c06-start-btn { background: #e9f5fb; border-color: #e9f5fb; color: #10283a; padding: .7em 1.6em; font-size: 1rem; }
+.c06-start-btn:hover { background: #fff; border-color: #fff; color: #10283a; }
+.c06-start-tip { margin: .6rem 0 0; color: rgba(203, 226, 238, .6); font-size: .74rem; }
+
+.c06-toast {
+  position: absolute;
+  left: 50%;
+  top: 14px;
+  z-index: 4;
+  transform: translateX(-50%);
+  max-width: calc(100% - 28px);
+  padding: .28rem 1rem;
+  border-radius: 999px;
+  background: rgba(255, 244, 213, .96);
+  color: #4f3c1d;
+  font-size: .88rem;
+  line-height: 1.7;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, .25);
+}
+
+.c06-prompt {
+  position: absolute;
+  left: 50%;
+  bottom: 22px;
+  z-index: 5;
+  transform: translateX(-50%);
+  width: min(calc(100% - 28px), 430px);
+  padding: .65rem 1rem .75rem;
+  border: 1px solid #cfae76;
+  border-radius: 4px;
+  background: rgba(255, 250, 238, .96);
+  color: var(--c-ink);
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0, 16, 27, .45);
+}
+.c06-prompt p { margin: 0 0 .2rem; font-size: .8rem; color: var(--c-ink-soft); }
+.c06-prompt .c06-prompt-key { margin: 0 0 .4rem; color: var(--c-ink); font-family: var(--font-display); font-size: 1.35rem; }
+.c06-prompt-btn { padding: .32em 1em; font-size: .78rem; }
+
+.c06-under { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; margin-top: .55rem; }
+.c06-touch { display: flex; gap: .5rem; }
+.c06-touch button {
+  min-width: 76px;
+  padding: .42rem .8rem;
+  border: 1px solid var(--c-line-strong);
+  border-radius: 4px;
+  background: var(--c-card);
+  color: var(--c-ink);
+  font-size: .88rem;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+.c06-touch button:active { background: var(--c-ice); }
+.c06-under-links { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem 1rem; margin-left: auto; font-size: .78rem; }
+.c06-under-links button { padding: 0; border: 0; background: none; color: var(--c-ice-deep); text-decoration: underline; text-underline-offset: .2em; cursor: pointer; font-size: inherit; }
+.c06-under-links a { color: var(--c-ice-deep); }
+
+.c06-winbar {
+  margin-top: 1rem;
+  padding: 1.1rem 1.3rem 1rem;
+  border: 1px solid var(--c-line-strong);
+  border-left: 3px solid var(--c-seal);
+  background: var(--c-card);
+}
+.c06-win-kicker { margin: 0; color: var(--c-seal); font-size: .76rem; letter-spacing: .16em; }
+.c06-winbar h2 { margin: .2rem 0 .3rem; font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 500; }
+.c06-winbar p { margin: 0 0 .5rem; }
+.c06-winbar #c06-new-best { color: var(--c-seal); font-size: .8rem; }
+.c06-small-note { margin: .8rem 0 0; color: var(--c-ink-soft); font-size: .76rem; }
+
+.c06-table { width: 100%; }
+
+@media (max-width: 760px) {
+  .c06-hero { grid-template-columns: 1fr; gap: 1rem; }
+  .c06-hero-art { width: min(58vw, 230px); order: -1; justify-self: end; }
+  .c06-step-list { grid-template-columns: 1fr; }
+  .c06-play-head > p { margin-left: 0; flex-basis: 100%; }
+  .c06-pips { gap: 3px; }
+  .c06-pip { width: 16px; height: 10px; }
+  .c06-under-links { margin-left: 0; }
+  .c06-touch button { min-width: 86px; padding: .55rem .8rem; font-size: .98rem; }
+  .c06-start-desc { font-size: .82rem; }
+  .c06-start-card h2 { font-size: 1.7rem; }
+}

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>站内搜索｜雪的距离</title>
+  <meta name="description" content="用关键词查找《雪的距离》全站页面。">
+  <link rel="stylesheet" href="Styles/tokens.css">
+  <link rel="stylesheet" href="Styles/base.css">
+  <link rel="stylesheet" href="Styles/search.css">
+  <link rel="icon" type="image/svg+xml" href="Images/brand/favicon.svg">
+</head>
+<body class="page page-search page-inner with-snow" data-section="search">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="雪的距离 · 首页">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M16 3v26M3.7 9.5l24.6 13M3.7 22.5l24.6-13"/><path d="M16 7l-3-3M16 7l3-3M16 25l-3 3M16 25l3 3M5.5 11.5l.9-3.6 3.5 1M26.5 20.5l-.9 3.6-3.5-1M5.5 20.5l.9 3.6 3.5-1M26.5 11.5l-.9-3.6-3.5 1"/></g><circle cx="16" cy="16" r="1.5" fill="currentColor"/></svg>
+      <span class="brand-name">雪的距离</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+          <li><a href="01-origin/index.html" data-section="01-origin"><span class="nav-num">01</span>雪从哪里来</a></li>
+          <li><a href="02-shape/index.html" data-section="02-shape"><span class="nav-num">02</span>雪的样子</a></li>
+          <li><a href="03-poetry/index.html" data-section="03-poetry"><span class="nav-num">03</span>雪的诗文</a></li>
+          <li><a href="04-stories/index.html" data-section="04-stories"><span class="nav-num">04</span>雪的故事</a></li>
+          <li><a href="05-after/index.html" data-section="05-after"><span class="nav-num">05</span>雪的归处</a></li>
+          <li><a href="06-game/index.html" data-section="06-game"><span class="nav-num">06</span>接雪</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-main">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="index.html">首页</a><span aria-hidden="true">/</span><span aria-current="page">站内搜索</span></nav>
+    <header class="page-head">
+      <p class="eyebrow">全站检索</p>
+      <h1>站内搜索</h1>
+      <p class="lede">输入一个词，在 39 个页面里找一找。搜索索引由 jQuery 的 $.getJSON 读入——这也是本站的 AJAX 实践。</p>
+    </header>
+    <form id="search-form" class="search-form" role="search">
+      <label class="visually-hidden" for="search-input">搜索关键词</label>
+      <input id="search-input" name="q" type="search" placeholder="例如：雪晶、江雪、冰川、雪人" autocomplete="off">
+      <button class="btn" type="submit">搜索</button>
+    </form>
+    <p id="search-status" class="search-status" role="status" aria-live="polite">正在读取索引……</p>
+    <ol id="search-results" class="search-results"></ol>
+    <noscript><p>站内搜索需要启用 JavaScript。</p></noscript>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-meta">雪的距离 · 从云端到掌心，一场雪要走多远</p>
+    <ul class="footer-links">
+      <li><a href="about.html">设计手记</a></li>
+      <li><a href="sources.html">参考来源</a></li>
+      <li><a href="search.html">站内搜索</a></li>
+      <li><a href="index.html">回首页</a></li>
+    </ul>
+  </div>
+</footer>
+  <script src="Scripts/vendor/jquery-3.7.1.min.js"></script>
+  <script src="Scripts/site.js"></script>
+  <script src="Scripts/snowfall.js"></script>
+  <script src="Scripts/search.js"></script>
+</body>
+</html>

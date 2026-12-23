@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>接雪的制作手记｜接雪｜雪的距离</title>
+  <meta name="description" content="接雪的制作手记：状态机、碰撞检测与时间调校。">
+  <link rel="stylesheet" href="../Styles/tokens.css">
+  <link rel="stylesheet" href="../Styles/base.css">
+  <link rel="stylesheet" href="../Styles/06-game.css">
+  <link rel="icon" type="image/svg+xml" href="../Images/brand/favicon.svg">
+</head>
+<body class="page page-06-game page-inner with-snow page-detail" data-section="06-game">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html" aria-label="雪的距离 · 首页">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M16 3v26M3.7 9.5l24.6 13M3.7 22.5l24.6-13"/><path d="M16 7l-3-3M16 7l3-3M16 25l-3 3M16 25l3 3M5.5 11.5l.9-3.6 3.5 1M26.5 20.5l-.9 3.6-3.5-1M5.5 20.5l.9 3.6 3.5-1M26.5 11.5l-.9-3.6-3.5 1"/></g><circle cx="16" cy="16" r="1.5" fill="currentColor"/></svg>
+      <span class="brand-name">雪的距离</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">菜单</button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+          <li><a href="../01-origin/index.html" data-section="01-origin"><span class="nav-num">01</span>雪从哪里来</a></li>
+          <li><a href="../02-shape/index.html" data-section="02-shape"><span class="nav-num">02</span>雪的样子</a></li>
+          <li><a href="../03-poetry/index.html" data-section="03-poetry"><span class="nav-num">03</span>雪的诗文</a></li>
+          <li><a href="../04-stories/index.html" data-section="04-stories"><span class="nav-num">04</span>雪的故事</a></li>
+          <li><a href="../05-after/index.html" data-section="05-after"><span class="nav-num">05</span>雪的归处</a></li>
+          <li><a href="../06-game/index.html" data-section="06-game" aria-current="true"><span class="nav-num">06</span>接雪</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-main">
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span aria-hidden="true">/</span><a href="index.html">接雪</a><span aria-hidden="true">/</span><span aria-current="page">接雪的制作手记</span></nav>
+    <header class="page-head">
+      <p class="eyebrow">栏目 06 · 接雪</p>
+      <h1>接雪的制作手记</h1>
+      <p class="lede">接雪的制作手记：状态机、碰撞检测与时间调校。</p>
+    </header>
+    <article class="prose c06-article">
+      <p class="c06-key">这一页写给想知道“它是怎么做出来的”的人。</p>
+      <h2>文件在哪</h2>
+      <ul>
+        <li><code>06-game/play.html</code>：游戏页面（画布、HUD、提示层）。</li>
+        <li><code>Scripts/06-game.js</code>：全部游戏逻辑，约 500 行原生 JavaScript。</li>
+        <li><code>Styles/06-game.css</code>：游戏页面的布局与外观。</li>
+      </ul>
+      <p>没有用游戏引擎，也没有引入任何外部图片或字体。</p>
+      <h2>一个循环：六个状态</h2>
+      <table class="table c06-table">
+        <thead><tr><th scope="col">状态</th><th scope="col">发生什么</th><th scope="col">怎么离开</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">ready</th><td>开始画面，等待开始</td><td>点击「开始接雪」或按空格</td></tr>
+          <tr><th scope="row">playing</th><td>雪花下落，左右移动，判定接住</td><td>进度达到 10 格</td></tr>
+          <tr><th scope="row">goEdge</th><td>不再增加进度，左边「雪堆」亮起</td><td>小人走到 x ≤ 132</td></tr>
+          <tr><th scope="row">prompt</th><td>出现「按空格堆雪人」提示</td><td>按下空格或点击按钮</td></tr>
+          <tr><th scope="row">build</th><td>1.25 秒内雪球、帽子、五官依次出现</td><td>建造进度结束</td></tr>
+          <tr><th scope="row">win</th><td>画面定格在雪人上，显示用时</td><td>按「再玩一次」回到 playing</td></tr>
+        </tbody>
+      </table>
+      <p>时间只通过累加 <code>dt</code> 来算；<code>requestAnimationFrame</code> 给的时间差会被截到最多 0.05 秒，所以切换标签页再回来，也不会“瞬间多出好几秒”。</p>
+      <h2>“10 秒左右”是怎么调出来的</h2>
+      <ol>
+        <li><strong>雪花序列固定。</strong>前八朵的分值依次是 <code>1, 1, 2, 1, 1, 2, 1, 1</code>，正好 10 格；之后继续循环，漏了也还能再接到。</li>
+        <li><strong>出雪节奏是 0.52 秒一朵</strong>，第一朵在 0.38 秒后出现。小雪花下落约 218 像素/秒，大雪花约 165 像素/秒，从画面上方到篮子大约要 2～3 秒——不慢，够来得及左右移动。</li>
+        <li><strong>移动速度 520 像素/秒。</strong>从画面中间走到左边雪堆，不到 1 秒。</li>
+        <li><strong>堆雪人的动画是 1.25 秒。</strong>一顿操作刚刚好：连续接中，约 8～10 秒就能看到雪人；慢一点，10 秒上下也能通关。</li>
+      </ol>
+      <h2>怎样算“接住”？</h2>
+      <p>每一帧都遍历雪花：当它的中心落到篮子口（<code>GROUND - 90</code>）附近，并且与小人中心的水平距离不大于约 58 像素时，就判定接住。小雪花 +1，大雪花 +2，并封顶在 10 格。漏接的雪花会继续落到画面外，但不会扣分，也不会结束游戏。</p>
+      <h2>几个细节</h2>
+      <ul>
+        <li>画布固定 960 × 600 的逻辑坐标，按容器宽度和屏幕像素比（最高 2×）缩放，所以高分屏也不糊。</li>
+        <li>键盘支持 ← → 和 A / D；触屏按钮用 pointerdown / pointerup，按住就会连续移动。</li>
+        <li>屏幕阅读器可以通过 <code>role="status"</code> 的隐藏文字听到阶段提示；游戏不依赖颜色传达信息。</li>
+        <li>最佳成绩存在 <code>localStorage</code> 的 <code>snow-distance:catch-best</code> 里，不上传。</li>
+      </ul>
+      <div class="btn-row"><a class="btn" href="play.html">回游戏试试 →</a><a class="btn btn--ghost" href="how-to-play.html">看玩法</a></div>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-meta">雪的距离 · 从云端到掌心，一场雪要走多远</p>
+    <ul class="footer-links">
+      <li><a href="../about.html">设计手记</a></li>
+      <li><a href="../sources.html">参考来源</a></li>
+      <li><a href="../search.html">站内搜索</a></li>
+      <li><a href="../index.html">回首页</a></li>
+    </ul>
+  </div>
+</footer>
+  <script src="../Scripts/vendor/jquery-3.7.1.min.js"></script>
+  <script src="../Scripts/site.js"></script>
+  <script src="../Scripts/snowfall.js"></script>
+  <script src="../Scripts/06-game.js"></script>
+</body>
+</html>

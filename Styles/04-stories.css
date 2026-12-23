@@ -1,0 +1,91 @@
+/* 04 · 雪的故事 —— 栏目专属样式（.c04- 前缀） */
+
+.c04-lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+  line-height: 1.75;
+  margin-bottom: .7rem;
+}
+.c04-intro { max-width: 76ch; }
+
+.c04-legend {
+  margin: 1.4rem 0 2rem;
+  padding: .8rem 0;
+  border-top: 1px solid var(--c-line);
+  border-bottom: 1px solid var(--c-line);
+  color: var(--c-ink-soft);
+  font-size: .84rem;
+  line-height: 1.8;
+}
+.c04-legend p { margin: 0 0 .4rem; }
+.c04-legend p:last-child { margin-bottom: 0; }
+
+.c04-badge {
+  display: inline-block;
+  margin-right: .55em;
+  padding: 0 .6em;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: .74rem;
+  line-height: 1.75;
+  white-space: nowrap;
+}
+.c04-badge--fact { color: var(--c-ice-deep); background: rgba(169, 199, 218, .16); }
+.c04-badge--fiction { color: var(--c-seal); background: rgba(160, 60, 40, .07); }
+
+/* 目录 */
+.c04-toc { list-style: none; margin: 1rem 0 2.5rem; padding: 0; border-top: 1px solid var(--c-line-strong); }
+.c04-toc li { border-bottom: 1px solid var(--c-line); }
+.c04-toc-item {
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.4rem;
+  padding: 1.1rem 0;
+  color: inherit;
+  text-decoration: none;
+  transition: background .18s var(--ease);
+}
+.c04-toc-item:hover { background: rgba(169, 199, 218, .13); color: inherit; }
+.c04-toc-thumb { margin: 0; border: 1px solid var(--c-line); background: var(--c-card); }
+.c04-toc-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.c04-toc-meta { margin: 0 0 .25rem; color: var(--c-ink-soft); font-size: .77rem; }
+.c04-toc-text h2 { margin: 0 0 .1rem; font-size: clamp(1.22rem, 2vw, 1.55rem); font-weight: 600; }
+.c04-toc-text > p:last-child { margin: 0; color: var(--c-ink-soft); font-size: .86rem; line-height: 1.6; }
+.c04-toc-arrow { font-size: 1.3rem; color: var(--c-ice-deep); padding-right: .4rem; }
+
+/* 故事页 */
+.c04-figure {
+  width: min(100%, 980px);
+  margin: .8rem auto 2.2rem;
+  padding: .55rem;
+  border: 1px solid var(--c-line-strong);
+  background: var(--c-card);
+}
+.c04-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--c-line); }
+.c04-figure figcaption { margin: .55rem .25rem .1rem; font-size: .83rem; line-height: 1.75; color: var(--c-ink-soft); }
+.c04-figure figcaption strong { color: var(--c-ink); font-family: var(--font-display); }
+.c04-fig-credit { display: block; margin-top: .1rem; font-size: .74rem; color: var(--c-ink-soft); opacity: .8; }
+
+.c04-article { max-width: var(--measure); }
+.c04-story-meta { margin: 0 0 1.3rem; color: var(--c-ink-soft); font-size: .82rem; }
+.c04-quote-from { margin: -.9rem 0 1.8rem; color: var(--c-ink-soft); font-size: .82rem; text-align: right; }
+
+.c04-think {
+  max-width: var(--measure);
+  margin: 2.5rem 0 0;
+  padding: 1rem 1.3rem 1.1rem;
+  border: 1px solid var(--c-line);
+  border-top: 2px solid var(--c-ice-deep);
+  background: rgba(169, 199, 218, .12);
+}
+.c04-think h2 { margin: 0 0 .4rem; font-size: 1.25rem; }
+.c04-think ol { margin: 0; padding-left: 1.4em; }
+.c04-think li { margin: .25em 0; line-height: 1.85; font-size: .94rem; }
+
+@media (max-width: 720px) {
+  .c04-toc-item { grid-template-columns: 1fr auto; gap: .4rem .9rem; }
+  .c04-toc-thumb { grid-column: 1 / -1; }
+  .c04-toc-arrow { grid-column: 2; grid-row: 2; align-self: center; }
+  .c04-figure { padding: .35rem; }
+}

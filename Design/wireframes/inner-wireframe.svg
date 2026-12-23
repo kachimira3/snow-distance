@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="内页线框设计稿">
+  <rect width="1200" height="900" fill="#f7f4ec"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#1b2d3c">
+    <text x="36" y="28" font-size="15" font-weight="700">《雪的距离》· 栏目内容页线框（以《雪的故事》为例）</text>
+    <rect x="36" y="44" width="1128" height="48" fill="#fbf8f1" stroke="#7e93a2"/>
+    <text x="58" y="74" font-size="16">❄ 雪的距离</text>
+    <text x="808" y="74" font-size="13">01 雪从哪里来　　02 雪的样子　　03 雪的诗文　　04 雪的故事　　05 雪的归处　　06 接雪</text>
+    <text x="52" y="122" font-size="12" fill="#536474">首页 / 雪的故事 / 谢道韫：未若柳絮因风起</text>
+    <text x="52" y="155" font-size="12" fill="#a03c28">栏目 04 · 雪的故事</text>
+    <text x="52" y="208" font-size="42" font-family="Noto Serif SC, SimSun, serif">谢道韫：未若柳絮因风起</text>
+    <text x="52" y="240" font-size="14" fill="#536474">导语：一句话概括这一页（来自页面 desc）</text>
+    <line x1="52" y1="258" x2="1148" y2="258" stroke="#9db2bf"/>
+    <rect x="120" y="286" width="960" height="250" fill="#fbf8f1" stroke="#9db2bf"/>
+    <text x="560" y="416" font-size="18" text-anchor="middle" fill="#536474">故事插图（原创 SVG，16:9）</text>
+    <text x="134" y="526" font-size="12" fill="#536474">图注：原创插图｜《咏絮》…… 本站原创 · 见 Source/04-stories/</text>
+    <rect x="52" y="552" width="180" height="25" fill="#e3eef4" stroke="#3e6a82" rx="12"/>
+    <text x="64" y="570" font-size="12" fill="#3e6a82">史载 · 笔记　《世说新语·言语》</text>
+    <text x="52" y="622" font-size="24" font-family="Noto Serif SC, SimSun, serif">一场雪，两个比喻</text>
+    <g fill="#7e93a2">
+      <rect x="52" y="640" width="690" height="9"/><rect x="52" y="660" width="670" height="9"/>
+      <rect x="52" y="680" width="640" height="9"/><rect x="52" y="700" width="560" height="9"/>
+      <rect x="52" y="726" width="692" height="46" fill="none" stroke="#9db2bf"/>
+    </g>
+    <text x="64" y="754" font-size="12" fill="#536474">blockquote 引文（宋体，左细线）</text>
+    <text x="52" y="812" font-size="18" font-family="Noto Serif SC, SimSun, serif">读一读，想一想</text>
+    <rect x="52" y="824" width="690" height="44" fill="#e3eef4" stroke="#9db2bf"/>
+    <text x="70" y="850" font-size="12" fill="#536474">问题 1 · 问题 2（浅冰蓝底）</text>
+    <text x="52" y="892" font-size="12" fill="#536474">参考来源：页尾小字（每页必须有）　　← 上一篇 ｜ 下一篇 →</text>
+    <text x="1090" y="860" font-size="12" fill="#536474">右下：飘雪开/关</text>
+  </g>
+</svg>

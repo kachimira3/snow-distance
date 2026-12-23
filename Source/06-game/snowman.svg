@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 520" role="img" aria-labelledby="sm-title">
+  <title id="sm-title">原创插图：一个戴着蓝帽子、红围巾的雪人，站在雪地上</title>
+  <defs>
+    <radialGradient id="sm-ball" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".68" stop-color="#f1f9fd"/><stop offset="1" stop-color="#cbdde7"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="210" cy="462" rx="130" ry="20" fill="#c1d8e4" opacity=".65"/>
+  <ellipse cx="210" cy="474" rx="170" ry="17" fill="#c1d8e4" opacity=".4"/>
+  <!-- arms -->
+  <g stroke="#725939" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M260 288 L338 242 L362 200 M327 248 L350 255"/>
+    <path d="M160 288 L82 242 L58 200 M73 248 L50 255"/>
+  </g>
+  <!-- balls -->
+  <circle cx="210" cy="385" r="92" fill="url(#sm-ball)" stroke="#8baec2" stroke-width="4"/>
+  <circle cx="210" cy="270" r="66" fill="url(#sm-ball)" stroke="#8baec2" stroke-width="4"/>
+  <circle cx="210" cy="176" r="46" fill="url(#sm-ball)" stroke="#8baec2" stroke-width="4"/>
+  <!-- buttons -->
+  <g fill="#2e4b5d">
+    <circle cx="210" cy="315" r="5.5"/><circle cx="210" cy="350" r="5.5"/><circle cx="210" cy="385" r="5.5"/><circle cx="210" cy="420" r="5.5"/>
+  </g>
+  <!-- face -->
+  <g fill="#233844"><circle cx="194" cy="168" r="4.5"/><circle cx="226" cy="168" r="4.5"/></g>
+  <path d="M210 179 L250 187 L210 193 Z" fill="#e78935" stroke="#9c5725" stroke-width="1.5"/>
+  <path d="M196 198 Q210 211 224 198" fill="none" stroke="#3d5766" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#3d5766"><circle cx="198" cy="202" r="2"/><circle cx="210" cy="206" r="2"/><circle cx="222" cy="202" r="2"/></g>
+  <!-- scarf -->
+  <path d="M157 210 Q210 236 263 210 L263 230 Q210 256 157 230 Z" fill="#ad4a32"/>
+  <path d="M231 233 L252 233 L252 292 L232 292 Z" fill="#ad4a32"/>
+  <path d="M238 285 L250 285" stroke="#f0d6b0" stroke-width="3"/>
+  <!-- hat -->
+  <path d="M165 154 L255 154 L268 104 L152 104 Z" fill="#345f76" stroke="#1d3545" stroke-width="3"/>
+  <rect x="148" y="96" width="124" height="14" rx="4" fill="#dceef6" stroke="#1d3545" stroke-width="2"/>
+  <circle cx="210" cy="106" r="0" fill="none"/>
+  <!-- snowflakes -->
+  <g fill="#c0d9e7" opacity=".9">
+    <circle cx="48" cy="90" r="4"/><circle cx="352" cy="60" r="5"/><circle cx="380" cy="150" r="3"/>
+    <circle cx="36" cy="300" r="3"/><circle cx="388" cy="330" r="4"/><circle cx="90" cy="450" r="3"/><circle cx="342" cy="448" r="3"/>
+  </g>
+</svg>

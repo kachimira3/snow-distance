@@ -1,0 +1,48 @@
+/* ============================================================
+   《雪的距离》· 设计变量（tokens）
+   —— 换气质只改这一份；公共层归组长，栏目同学不要改。
+   颜色暂为骨架默认值，等设计定稿后在 tokens 里替换即可。
+   ============================================================ */
+:root {
+  /* 雪夜（深色区） */
+  --c-night: #0b1622;
+  --c-night-soft: #152838;
+
+  /* 雪后纸白（内页） */
+  --c-paper: #f4f0e6;
+  --c-paper-deep: #e9e2d3;
+  --c-card: #fbf8f1;
+
+  /* 墨色与文字 */
+  --c-ink: #17232e;
+  --c-ink-soft: #536474;
+
+  /* 冰蓝与一点朱砂 */
+  --c-ice: #a9c7da;
+  --c-ice-deep: #3e6a82;
+  --c-seal: #a03c28;
+  --c-snow: #f8fbfd;
+
+  --c-line: rgba(23, 35, 46, .16);
+  --c-line-strong: rgba(23, 35, 46, .38);
+
+  /* 字体栈：系统中文优先；需要换字时改这里 */
+  --font-display: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-body: "Noto Sans SC", "Source Han Sans SC", "Microsoft YaHei", "PingFang SC", "Hiragino Sans GB", sans-serif;
+
+  --wrap: 1120px;
+  --measure: 68ch;
+  --header-h: 72px;
+  --radius: 2px;
+  --ease: cubic-bezier(.22, .61, .36, 1);
+}
+
+/* 深色区的局部变量（需要时给元素加 .tone-night） */
+.tone-night {
+  --c-ink: #eef4f8;
+  --c-ink-soft: #a9bccb;
+  --c-line: rgba(238, 244, 248, .22);
+  --c-card: rgba(255, 255, 255, .06);
+  background: var(--c-night);
+  color: var(--c-ink);
+}

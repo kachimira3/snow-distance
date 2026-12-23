@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="板状雪晶图标">
+<g fill="none" stroke="#3e6a82" stroke-linecap="round" stroke-linejoin="round">
+  <polygon points="90.0,23.0 148.0,56.5 148.0,123.5 90.0,157.0 32.0,123.5 32.0,56.5" fill="rgba(169,199,218,.18)" stroke-width="2.4"/>
+  <polygon points="90.0,42.0 131.6,66.0 131.6,114.0 90.0,138.0 48.4,114.0 48.4,66.0" stroke-width="1.4"/>
+  <polygon points="90.0,62.0 114.2,76.0 114.2,104.0 90.0,118.0 65.8,104.0 65.8,76.0" fill="rgba(169,199,218,.25)" stroke-width="1.6"/>
+  <path d="M138.0 90.0L157.0 90.0" stroke-width="1.2" opacity=".7"/>
+  <path d="M114.0 131.6L123.5 148.0" stroke-width="1.2" opacity=".7"/>
+  <path d="M66.0 131.6L56.5 148.0" stroke-width="1.2" opacity=".7"/>
+  <path d="M42.0 90.0L23.0 90.0" stroke-width="1.2" opacity=".7"/>
+  <path d="M66.0 48.4L56.5 32.0" stroke-width="1.2" opacity=".7"/>
+  <path d="M114.0 48.4L123.5 32.0" stroke-width="1.2" opacity=".7"/>
+  <circle cx="90" cy="90" r="4" fill="#3e6a82"/>
+</g>
+</svg>

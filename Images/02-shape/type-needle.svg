@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="针状雪晶图标">
+<g fill="none" stroke="#3e6a82" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="rotate(22 90 90)">
+    <path d="M90 10 L99 90 L90 170 L81 90Z" fill="rgba(169,199,218,.2)" stroke-width="2.1"/>
+    <path d="M66 30 L72 90 L66 150 L60 90Z" fill="rgba(169,199,218,.13)" stroke-width="1.6"/>
+    <path d="M114 32 L120 90 L114 148 L108 90Z" fill="rgba(169,199,218,.13)" stroke-width="1.6"/>
+    <path d="M90 10V170" stroke-width="1"/>
+  </g>
+</g>
+</svg>

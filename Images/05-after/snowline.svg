@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="sl-title">
+  <title id="sl-title">雪线示意图：山体上方的白色覆盖为多年积雪，虚线的位置即雪线</title>
+  <defs>
+    <clipPath id="sl-clip"><path d="M60 448 L235 285 L320 345 L450 82 L540 244 L640 180 L840 448 Z"/></clipPath>
+    <linearGradient id="sl-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef3f3"/><stop offset="1" stop-color="#f6f1e5"/></linearGradient>
+  </defs>
+  <rect width="900" height="500" fill="url(#sl-sky)"/>
+  <path d="M0 450 Q150 420 300 444 T600 440 T900 450 L900 500 L0 500Z" fill="#d6e1dd"/>
+  <path d="M60 448 L235 285 L320 345 L450 82 L540 244 L640 180 L840 448 Z" fill="#aec8d5" stroke="#2f4d60" stroke-width="3" stroke-linejoin="round"/>
+  <g clip-path="url(#sl-clip)">
+    <path d="M0 0 H900 V238 Q820 214 745 236 T590 226 T450 248 T290 228 T110 246 L0 226 Z" fill="#f8fbfd"/>
+    <g stroke="#bfd5df" stroke-width="2" fill="none" opacity=".8">
+      <path d="M450 82 L430 250 M450 82 L480 250 M450 130 L410 250 M450 150 L505 250 M450 180 L400 255 M450 190 L530 255"/>
+      <path d="M235 285 L200 440 M235 285 L270 400 M640 180 L610 300 M640 180 L690 330"/>
+    </g>
+  </g>
+  <!-- snowline dashed -->
+  <line x1="36" y1="238" x2="846" y2="238" stroke="#a03c28" stroke-width="2.5" stroke-dasharray="7 8"/>
+  <rect x="46" y="213" width="80" height="46" rx="4" fill="#f7f0e1" stroke="#a03c28" stroke-width="1.5"/>
+  <text x="86" y="244" text-anchor="middle" font-family="Songti SC, SimSun, serif" font-size="23" fill="#a03c28">雪线</text>
+  <text x="86" y="280" text-anchor="middle" font-size="13" fill="#536474">年降雪量 ≈ 年消融量</text>
+  <g font-size="16" fill="#2f4b5c" font-family="Microsoft YaHei, sans-serif">
+    <text x="668" y="130">雪线以上</text><text x="668" y="153" font-size="13" fill="#536474">年降雪 &gt; 年消融</text>
+    <text x="668" y="176" font-size="13" fill="#536474">多年积雪 · 冰川的积累区</text>
+    <text x="668" y="374">雪线以下</text><text x="668" y="397" font-size="13" fill="#536474">年降雪 &lt; 年消融</text>
+    <text x="668" y="420" font-size="13" fill="#536474">季节性积雪</text>
+  </g>
+  <g stroke="#3e6a82" stroke-width="2" fill="none">
+    <path d="M560 60 V30 M553 38 L560 30 L567 38"/>
+    <path d="M560 470 V66" opacity=".25"/>
+  </g>
+  <text x="576" y="48" font-size="13" fill="#3e6a82">海拔升高</text>
+  <text x="576" y="66" font-size="13" fill="#3e6a82">气温降低</text>
+  <text x="450" y="485" text-anchor="middle" font-size="12" fill="#6d7d88">示意图 · 非按比例</text>
+</svg>

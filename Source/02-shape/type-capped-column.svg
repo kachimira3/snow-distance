@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-label="帽柱状雪晶图标">
+<g fill="none" stroke="#3e6a82" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="76" y="50" width="28" height="80" fill="rgba(169,199,218,.16)" stroke-width="2.2"/>
+  <path d="M90 48V18 M90 48L76 39 M90 48L104 39 M90 132V162 M90 132L76 141 M90 132L104 141" stroke-width="1.8"/>
+  <polygon points="90.0,6.0 109.1,17.0 109.1,39.0 90.0,50.0 70.9,39.0 70.9,17.0" fill="rgba(169,199,218,.24)" stroke-width="1.8"/>
+  <polygon points="90.0,130.0 109.1,141.0 109.1,163.0 90.0,174.0 70.9,163.0 70.9,141.0" fill="rgba(169,199,218,.24)" stroke-width="1.8"/>
+  <path d="M76 50L90 60L104 50" stroke-width="1.2"/>
+</g>
+</svg>

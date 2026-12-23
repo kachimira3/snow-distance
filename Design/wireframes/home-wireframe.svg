@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="首页线框设计稿">
+  <rect width="1200" height="900" fill="#f7f4ec"/>
+  <g font-family="Noto Sans SC, Microsoft YaHei, sans-serif" fill="#1b2d3c">
+    <text x="36" y="28" font-size="15" font-weight="700">《雪的距离》· 首页线框（1440 设计稿的等比示意，不按实际字号）</text>
+    <rect x="36" y="44" width="1128" height="50" fill="#fbf8f1" stroke="#7e93a2"/>
+    <text x="58" y="76" font-size="18">❄ 雪的距离</text>
+    <text x="820" y="76" font-size="14">01 雪从哪里来　　02 雪的样子　　03 雪的诗文　　04 雪的故事　　05 雪的归处　　06 接雪</text>
+    <rect x="36" y="94" width="1128" height="424" fill="#0b1622"/>
+    <text x="80" y="200" font-size="14" fill="#a9c7da">冬 · 观察 · 距离</text>
+    <text x="80" y="316" font-size="104" fill="#edf7fc" font-family="Noto Serif SC, SimSun, serif">雪 的 距 离</text>
+    <text x="84" y="366" font-size="24" fill="#a9c7da">从云端到掌心，一场雪要走多远。</text>
+    <text x="84" y="452" font-size="13" fill="#a9c7da">↓ 往下看，一场雪的六个方向</text>
+    <line x1="1052" y1="145" x2="1052" y2="400" stroke="#a9c7da" stroke-dasharray="2 16"/>
+    <text x="1000" y="134" font-size="14" fill="#a9c7da">云上 3000 m</text>
+    <text x="1000" y="420" font-size="14" fill="#a9c7da">掌心 0 m</text>
+    <text x="80" y="550" font-size="13" fill="#6c7b86">渐隐到纸白</text>
+    <text x="48" y="620" font-size="15" font-weight="700">写在前面</text>
+    <text x="48" y="668" font-size="38" font-family="Noto Serif SC, SimSun, serif">一场雪，从云里落到诗里。</text>
+    <rect x="640" y="610" width="500" height="94" fill="#fbf8f1" stroke="#c5d0d7"/>
+    <text x="660" y="642" font-size="13" fill="#536474">概念段落 + 中谷宇吉郎引文</text>
+    <text x="660" y="670" font-size="13" fill="#536474">（两栏，左大字 / 右正文）</text>
+    <text x="48" y="762" font-size="15" font-weight="700">六个栏目</text>
+    <text x="48" y="802" font-size="30" font-family="Noto Serif SC, SimSun, serif">把一场雪，走成六步。</text>
+    <g stroke="#879ca9" fill="#fbf8f1">
+      <rect x="48" y="822" width="538" height="54"/><rect x="610" y="822" width="538" height="54"/>
+    </g>
+    <text x="70" y="855" font-size="14">01 雪从哪里来　　→</text>
+    <text x="634" y="855" font-size="14">02 雪的样子　　→</text>
+    <text x="48" y="896" font-size="12" fill="#536474">（实际页面在此后还有 03–06 六栏条目 +「动动手指」三张卡片 + 页脚）</text>
+  </g>
+</svg>
